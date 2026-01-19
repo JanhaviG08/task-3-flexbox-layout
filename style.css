@@ -1,0 +1,109 @@
+/* ===== Global Styles ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+/* ===== Header ===== */
+.header {
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 20px;
+}
+
+/* Flexbox used to align header content and nav */
+.header {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* ===== Navigation ===== */
+.nav {
+    display: flex;                 /* enables flexbox */
+    justify-content: center;       /* centers nav links */
+    gap: 20px;
+    flex-wrap: wrap;               /* wraps links on small screens */
+}
+
+.nav a {
+    color: #93c5fd;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Main Container ===== */
+.container {
+    width: 85%;
+    margin: 30px auto;
+}
+
+/* ===== Card Sections ===== */
+.card {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border-left: 6px solid #3b82f6;
+}
+
+/* ===== About Section Flexbox ===== */
+.about-flex {
+    display: flex;                 /* flex layout */
+    align-items: center;           /* vertical alignment */
+    gap: 20px;
+    flex-wrap: wrap;               /* responsive wrapping */
+}
+
+.about-flex img {
+    max-width: 150px;
+    border-radius: 6px;
+    border: 3px solid #bfdbfe;
+    padding: 5px;
+}
+
+/* ===== Skills Flexbox ===== */
+.skills-flex {
+    display: flex;                 /* flex container */
+    flex-wrap: wrap;               /* allows wrapping */
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.skill-box {
+    background-color: #e0e7ff;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* ===== Footer ===== */
+.footer {
+    background-color: #0f172a;
+    color: #e5e7eb;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* ===== Responsive Adjustment ===== */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+}
